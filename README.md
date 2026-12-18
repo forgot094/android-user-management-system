@@ -41,6 +41,12 @@
 - 登录失败区分「账号不存在」与「密码错误」
 - 账号唯一性校验、最后一个管理员保护
 
+## 界面预览
+
+| 登录页 | 注册页 | 管理后台 |
+| --- | --- | --- |
+| ![登录页](docs/screenshots/login.png) | ![注册页](docs/screenshots/register.png) | ![管理后台](docs/screenshots/admin.png) |
+
 ## 项目结构
 
 ```
