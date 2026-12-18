@@ -85,6 +85,6 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 @Composable
 fun GreetingPreview() {
     MyFirstAppTheme {
-        Greeting("forgot123")
+        Greeting("forgot094")
     }
 }
