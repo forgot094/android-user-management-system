@@ -43,9 +43,13 @@
 
 ## 界面预览
 
-| 登录页 | 注册页 | 管理后台 |
-| --- | --- | --- |
-| ![登录页](docs/screenshots/login.png) | ![注册页](docs/screenshots/register.png) | ![管理后台](docs/screenshots/admin.png) |
+| 登录页 | 注册页 |
+| --- | --- |
+| ![登录页](docs/screenshots/login.png) | ![注册页](docs/screenshots/register.png) |
+
+| 管理后台（管理员） | 用户首页（普通用户） |
+| --- | --- |
+| ![管理后台](docs/screenshots/admin.png) | ![用户首页](docs/screenshots/home.png) |
 
 ## 项目结构
 
